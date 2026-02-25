@@ -16,5 +16,5 @@ ENTRYPOINT ["java", \
   "-XX:+UseContainerSupport", \
   "-XX:MaxRAMPercentage=75.0", \
   "-XX:+UseG1GC", \
-  "-Dspring.profiles.active=${SPRING_PROFILES_ACTIVE:prod}", \
+  "-Dspring.profiles.active=${SPRING_PROFILES_ACTIVE:dev}", \
   "-jar", "app.jar"]

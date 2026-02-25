@@ -272,7 +272,6 @@ public class BookingService {
         }
     }
 
-    // ============ Private helpers ============
 
     private LockSeatsResponse buildLockResponse(Booking booking) {
         return LockSeatsResponse.builder()
@@ -332,6 +331,4 @@ public class BookingService {
         UUID bookingId, UUID userId, UUID showId,
         BigDecimal amount, String paymentGateway, Instant confirmedAt) {}
 
-    public record BookingCancelledEvent(
-        UUID bookingId, UUID userId, String reason) {}
 }
